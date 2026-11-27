@@ -7,7 +7,7 @@ summary: Antes de poder abrir un caso de soporte con el soporte técnico de NetA
 = Regístrate para obtener soporte de NetApp Workload Factory para VMware
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -53,7 +53,7 @@ Al seleccionar esta opción, se abre la consola de NetApp en una nueva pestaña 
 La página *Recursos* debe mostrar que su cuenta está registrada para soporte.
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["Una captura de pantalla que muestra un número de serie de cuenta y una casilla de verificación verde y el texto registrado para soporte."]
+image:screenshot-support-registration.png["Una captura de pantalla que muestra un número de serie de cuenta y una casilla de verificación verde y el texto registrado para soporte."]
 
 +
 Tenga en cuenta que otros usuarios de la consola de NetApp no ​​verán este mismo estado de registro de soporte si no han asociado una cuenta del sitio de soporte de NetApp con su inicio de sesión de la consola de NetApp . Sin embargo, eso no significa que su cuenta de NetApp no ​​esté registrada para recibir soporte. Siempre que un usuario de la cuenta haya seguido estos pasos, su cuenta quedará registrada.
@@ -91,7 +91,7 @@ Al seleccionar esta opción, se abre la consola de NetApp en una nueva pestaña 
 
 . Busque el número de serie de su ID de cuenta en la página Recursos de soporte.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["Una captura de pantalla del menú Ayuda en el que Soporte es la primera opción de la lista"]
+image:screenshot-serial-number.png["Una captura de pantalla del menú Ayuda en el que Soporte es la primera opción de la lista"]
 
 . Navegue https://register.netapp.com["Sitio de registro de soporte de NetApp"^] y seleccione *No soy un Cliente de NetApp Registrado*.
 . Rellene los campos obligatorios (aquellos con asteriscos rojos).

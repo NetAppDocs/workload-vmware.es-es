@@ -7,7 +7,7 @@ summary: 'NetApp proporciona soporte para Workload Factory de distintas maneras.
 = Obtenga ayuda con NetApp Workload Factory para VMware
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -81,7 +81,7 @@ Los archivos adjuntos están limitados a 25 MB por archivo. Se admiten las sigui
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-create-case.png["Captura de pantalla del formulario Crear un caso que le permite crear un caso con el soporte de NetApp."]
+image:screenshot-create-case.png["Captura de pantalla del formulario Crear un caso que le permite crear un caso con el soporte de NetApp."]
 
 
 
@@ -141,19 +141,19 @@ La página *Administración de casos* muestra casos abiertos relacionados con la
 ** En *Casos de la organización*, selecciona *Ver* para ver todos los casos asociados a tu empresa.
 ** Modifique el rango de fechas eligiendo un rango de fechas exacto o eligiendo un marco de tiempo diferente.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-date-range.png["Captura de pantalla de la opción situada encima de la tabla en la página de gestión de casos que permite elegir un intervalo de fechas exacto o los últimos 7 días, 30 días o 3 meses."]
+image:screenshot-case-management-date-range.png["Captura de pantalla de la opción situada encima de la tabla en la página de gestión de casos que permite elegir un intervalo de fechas exacto o los últimos 7 días, 30 días o 3 meses."]
 
 ** Filtre el contenido de las columnas.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-filter.png["Captura de pantalla de la opción de filtro de la columna Estado que permite filtrar casos que coinciden con un estado específico, como activo o cerrado."]
+image:screenshot-case-management-filter.png["Captura de pantalla de la opción de filtro de la columna Estado que permite filtrar casos que coinciden con un estado específico, como activo o cerrado."]
 
-** Para cambiar las columnas que aparecen en la tabla, seleccione image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-columns.png["El icono más que se muestra en la tabla"] y, a continuación, elija las columnas que desea mostrar.
+** Cambia las columnas que aparecen en la tabla seleccionando image:icon-table-columns.png["El icono más que se muestra en la tabla"] y luego elige las columnas que te gustaría mostrar.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-columns.png["Captura de pantalla que muestra las columnas que puede mostrar en la tabla."]
+image:screenshot-case-management-columns.png["Captura de pantalla que muestra las columnas que puede mostrar en la tabla."]
 
 
 
-. Para gestionar un caso existente, image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-action.png["Icono con tres puntos que aparece en la última columna de la tabla"] seleccione y seleccione una de las opciones disponibles:
+. Gestiona un caso existente seleccionando image:icon-table-action.png["Icono con tres puntos que aparece en la última columna de la tabla"] y eligiendo una de las opciones disponibles:
 +
 ** *Ver caso*: Ver todos los detalles sobre un caso específico.
 ** *Actualizar notas de caso*: Proporcione detalles adicionales sobre su problema o seleccione *cargar archivos* para adjuntar hasta un máximo de cinco archivos.
@@ -164,6 +164,6 @@ Los archivos adjuntos están limitados a 25 MB por archivo. Se admiten las sigui
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-actions.png["Captura de pantalla que muestra las acciones que puede realizar después de seleccionar el menú de la última columna de la tabla."]
+image:screenshot-case-management-actions.png["Captura de pantalla que muestra las acciones que puede realizar después de seleccionar el menú de la última columna de la tabla."]
 
 
